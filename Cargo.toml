@@ -1,0 +1,12 @@
+[package]
+name = "solana-token-creator"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.37", features = ["full"] }
+anyhow = "1.0"
+solana-client = "1.18.26"
+solana-sdk = "1.18.26"
+spl-token = "4.0.0"
+spl-associated-token-account = "3.0.2"
